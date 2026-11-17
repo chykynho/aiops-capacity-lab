@@ -1,0 +1,16 @@
+{
+  "fonte": "data/public_demo (100% sintética)",
+  "vms_inventario": 253,
+  "hosts_inventario": 12,
+  "vms_com_alerta": 43,
+  "eventos_recurso": 167,
+  "eventos_por_recurso": {
+    "CPU": 7,
+    "Memória": 22,
+    "Disco": 138
+  },
+  "vm_dia_multirrecurso": 1,
+  "host_dia_duas_ou_mais_vms": 28,
+  "host_dia_duas_ou_mais_vms_e_recursos": 12,
+  "observacao": "Eventos = linhas dos CSVs de limiares; não representam incidentes confirmados. Coocorrência por dia e host não comprova dependência nem causa raiz."
+}
