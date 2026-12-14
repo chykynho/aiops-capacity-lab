@@ -1,0 +1,13 @@
+{
+  "fonte": "RMC_Recursos_vialactea.xlsx",
+  "sha256_planilha": "4548e863bcd93318b5b08340a3b4ea1ec05794fdfbfa31e06533a2e0f3c16108",
+  "abas": {
+    "cpu.csv": "HIST_CPU",
+    "mem.csv": "HIST_MEM"
+  },
+  "tratamento": "Exportação de duas abas, mantendo nomes fictícios, datas, valores e ausências. As grades de calendário e estados são derivados na análise.",
+  "arquivos": {
+    "cpu.csv": "b038d7e857e99ebbb8ecb1ebacf6a3982385e309d5e577a4b445fddf2d7b9332",
+    "mem.csv": "b77233ef315c559f01b4292b54622690373d7c46f33f523b8bf5a1ae70e49903"
+  }
+}

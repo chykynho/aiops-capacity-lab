@@ -1,0 +1,25 @@
+{
+  "fonte": "RMC_Recursos_vialactea.xlsx / HIST_CPU e HIST_MEM",
+  "tipo": "medicoes_reais_com_nomes_ficticios",
+  "periodo_inicio": "2026-03-12",
+  "periodo_fim": "2026-06-10",
+  "registros_cpu": 21199,
+  "registros_mem": 21199,
+  "vms": 241,
+  "limiar_pct": 80.0,
+  "registros_recurso_acima_limiar": 3516,
+  "dias_vm_alertados": 3516,
+  "episodios": 149,
+  "episodios_com_normalizacao": 107,
+  "episodios_abertos_no_fim": 42,
+  "dias_vm_incompletos": 732,
+  "agrupamento_pct": 95.76222980659841,
+  "teste_lacuna": {
+    "vm": "achernar-002",
+    "dia_removido": "2026-03-13",
+    "acao_no_dia_sem_dados": "AGUARDAR_TELEMETRIA",
+    "mesmo_episodio_antes_depois": true,
+    "normalizacao_falsa": false
+  },
+  "observacao": "Abertura de episódio é uma regra didática. Não há chamados, incidentes confirmados ou causa raiz identificada."
+}

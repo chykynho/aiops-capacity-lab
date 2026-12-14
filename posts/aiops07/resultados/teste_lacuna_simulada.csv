@@ -1,0 +1,4 @@
+cluster,vm,date,used_pct_cpu,used_pct_mem,alerta_cpu,alerta_mem,medidas_completas,estado_dado,episodio_id,acao
+vialactea,achernar-002,2026-03-12,5.896731720568827,90.92827664684336,False,True,True,ALERTA,vialactea/achernar-002/E001,ABRIR_EPISODIO
+vialactea,achernar-002,2026-03-13,,,False,False,False,INCOMPLETO,vialactea/achernar-002/E001,AGUARDAR_TELEMETRIA
+vialactea,achernar-002,2026-03-14,5.369481475816833,90.78326386875575,False,True,True,ALERTA,vialactea/achernar-002/E001,ATUALIZAR_EPISODIO
